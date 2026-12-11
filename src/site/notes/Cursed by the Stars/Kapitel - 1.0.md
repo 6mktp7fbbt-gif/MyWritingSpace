@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/cursed-by-the-stars/kapitel-1-0/","tags":["readytoread","workinprogress","firstdraft","complete","gardenEntry"],"dg-note-properties":{"tags":["readytoread","workinprogress","firstdraft","complete","gardenEntry"],"aliases":null}}
+{"dg-publish":true,"permalink":"/cursed-by-the-stars/kapitel-1-0/","tags":["readytoread","workinprogress","firstdraft","complete"],"dg-note-properties":{"tags":["readytoread","workinprogress","firstdraft","complete"],"aliases":null}}
 ---
 
 ![Kapitel Header.png](/img/user/Cursed%20by%20the%20Stars/Kapitel%20Header.png)
